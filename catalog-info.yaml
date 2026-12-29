@@ -1,9 +1,10 @@
+# ignore-recompute: title
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: csrf
-  title: csrf
-  description: Logic behind CSRF token creation and verification.
+  title: CSRF Token Library
+  description: County copy of the open-source csrf package (pillarjs/csrf), published under the county's npm scope. Creates and checks CSRF tokens. Only the online payments admin uses it.
   annotations:
     github.com/project-slug: ITDeptUtahCountyGovernment/csrf
     backstage.io/source-location: url:https://github.com/ITDeptUtahCountyGovernment/csrf/
@@ -19,8 +20,10 @@ metadata:
     itdept.dev/linting-enforced: "false"
     itdept.dev/ci-tested: "false"
     itdept.dev/rad-workflow-adopted: "false"
-    itdept.dev/REMOVE-THIS-ANNOTATION: "true"
 spec:
   type: library
   owner: group:default/gold-team
   lifecycle: production
+  stakeholders:
+    - group:default/info-systems
+    - group:default/county-employees
